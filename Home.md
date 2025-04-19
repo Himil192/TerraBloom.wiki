@@ -16,6 +16,7 @@ Installation
 Clone the repository:
 
 `git clone https://github.com/Himil192/terrabloom.git`
+
 `cd terrabloom`
 
 Install dependencies:
